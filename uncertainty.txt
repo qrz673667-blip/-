@@ -1,0 +1,11 @@
+% 不确定量 u(t) 结构（每小时）
+u(t) = [ delta_w(t); delta_pv(t); delta_load(t) ]
+
+% 不确定集类型：Gamma-预算集
+|delta_w(t)| <= Delta_w_max
+|delta_pv(t)| <= Delta_pv_max
+|delta_load(t)| <= Delta_load_max
+
+sum_t |delta_w(t)| / Delta_w_max   <= Gamma_w
+sum_t |delta_pv(t)| / Delta_pv_max <= Gamma_pv
+sum_t |delta_load(t)| / Delta_load_max <= Gamma_load
