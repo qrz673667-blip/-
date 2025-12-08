@@ -1,8 +1,0 @@
-% 第一阶段容量变量（x）
-P_w_cap
-P_pv_cap
-E_ess_cap
-P_ess_cap
-P_CCS_cap
-Q_sink_cap
-u_ess(t)   % 储能充放电二元变量（放入第一阶段）
